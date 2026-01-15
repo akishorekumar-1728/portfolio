@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Mouse using Hand Gestures</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1e3a8a;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.4rem;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1.5rem;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      color: #1e3a8a;
+      margin-top: 2rem;
+      margin-bottom: 0.8rem;
+    }
+
+    ul {
+      margin: 1rem 0;
+      padding-left: 1.2rem;
+    }
+
+    li {
+      margin-bottom: 0.7rem;
+    }
+
+    .button-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 2rem;
+    }
+
+    .button {
+      display: inline-block;
+      background: #1e3a8a;
+      color: white;
+      padding: 0.6rem 1.2rem;
+      font-size: 0.95rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .button:hover {
+      background: #f59e0b;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Virtual Mouse using Hand Gestures</h1>
+  </header>
+
+  <div class="container">
+
+    <!-- Optional Screenshot -->
+    <!-- <img src="assets\hand_gesture.png" alt="Virtual Mouse Demo"> -->
+
+    <h2>Overview</h2>
+    <p>
+      Virtual Mouse using Hand Gestures is a computer vision–based application that allows
+      users to control the mouse cursor using hand movements captured through a webcam.
+      The project eliminates the need for external hardware and demonstrates real-time
+      gesture recognition using Python-based computer vision libraries.
+    </p>
+
+    <h2>Key Features</h2>
+    <ul>
+      <li>Move the mouse cursor using index finger movement</li>
+      <li>Perform mouse click actions by pinching index finger and thumb</li>
+      <li>Real-time hand tracking using MediaPipe</li>
+      <li>Works with a standard webcam without additional hardware</li>
+      <li>Lightweight and responsive gesture detection</li>
+    </ul>
+
+    <h2>Technical Implementation</h2>
+    <ul>
+      <li>Used OpenCV to capture and process real-time webcam input</li>
+      <li>Implemented hand landmark detection using MediaPipe</li>
+      <li>Mapped finger positions to screen coordinates for cursor movement</li>
+      <li>Triggered mouse actions using PyAutoGUI based on gesture detection</li>
+      <li>Added gesture logic for click and scroll functionality</li>
+    </ul>
+
+    <h2>Tools & Technologies Used</h2>
+    <ul>
+      <li>Programming Language: Python</li>
+      <li>Computer Vision: OpenCV</li>
+      <li>Hand Tracking: MediaPipe</li>
+      <li>Automation: PyAutoGUI</li>
+    </ul>
+
+    <h2>Learning Outcomes</h2>
+    <ul>
+      <li>Gained hands-on experience in computer vision and real-time image processing</li>
+      <li>Learned how to work with hand landmark models and gesture-based interactions</li>
+      <li>Improved understanding of coordinate mapping and event triggering</li>
+      <li>Strengthened problem-solving and debugging skills in Python</li>
+    </ul>
+
+    <div class="button-group">
+      <a href="https://github.com/Dinesh-NPC/Hand_gesture_recognition" target="_blank" class="button">
+        <i class="fab fa-github"></i> View on GitHub
+      </a>
+      <a href="index.html" class="button">← Back to Portfolio</a>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2025 Dinesh Kumar. All rights reserved.
+  </footer>
+
+</body>
+</html>

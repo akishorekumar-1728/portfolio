@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinesh Kumar | Aspiring software developer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f9fafb;
+      color: #1f2937;
+      line-height: 1.6;
+      position: relative;
+    }
+
+    /* Left and right vertical gradient sidebars */
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      top: 0;
+      width: 80px;
+      height: 100vh;
+      background: linear-gradient(to bottom, #1e40af, #3b82f6);
+      opacity: 0.1;
+      z-index: -1;
+    }
+
+    body::before {
+      left: 0;
+    }
+
+    body::after {
+      right: 0;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 80px;
+      height: 100vh;
+      background: linear-gradient(to bottom, #1e40af, #3b82f6);
+      opacity: 0.1;
+      z-index: -1;
+    }
+
+    /* Right gradient sidebar */
+    body::after {
+      content: "";
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 80px;
+      height: 100vh;
+      background: linear-gradient(to bottom, #1e40af, #3b82f6);
+      opacity: 0.1;
+      z-index: -1;
+    }
+
+    /* Watermark text as a new fixed element */
+    .watermark-text {
+      position: fixed;
+      top: 20%;
+      left: 10px;
+      font-size: 3rem;
+      color: rgba(30, 58, 138, 0.1);
+      writing-mode: vertical-rl;
+      user-select: none;
+      pointer-events: none;
+      font-weight: 700;
+      z-index: 0;
+      /* Above sidebars */
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e40af);
+      color: white;
+      padding: 4rem 1rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('https://www.transparenttextures.com/patterns/cubes.png');
+      opacity: 0.08;
+      z-index: 0;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-top: 1rem;
+      position: relative;
+      z-index: 1;
+      color: white;
+    }
+
+    header p {
+      font-size: 1.4rem;
+      margin-top: 0.5rem;
+      color: #dbeafe;
+      position: relative;
+      z-index: 1;
+    }
+
+    .avatar {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 65%;
+      border: 4px solid #ffffff;
+    }
+
+    .socials {
+      margin-top: 1.5rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .socials a {
+      margin: 0 0.5rem;
+      color: white;
+      font-size: 1.6rem;
+      transition: color 0.3s ease;
+    }
+
+    .socials a:hover {
+      color: #fbbf24;
+    }
+
+    .socials .button {
+      display: inline-block;
+      background: #1e3a8a;
+      color: white;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-top: 1rem;
+      font-size: 0.95rem;
+      transition: background 0.3s ease;
+    }
+
+    .socials .button:hover {
+      background: #f59e0b;
+    }
+
+    nav {
+      display: flex;
+      justify-content: flex-start;
+      gap: 1rem;
+      background: #f8fafc;
+      padding: 1rem;
+      position: sticky;
+      overflow-x: auto;
+      white-space: nowrap;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      -webkit-overflow-scrolling: touch;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #1e293b;
+      font-weight: 600;
+      flex-shrink: 0;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #2563eb;
+    }
+
+    nav::-webkit-scrollbar {
+      display: none;
+      /* Optional: hide scrollbar */
+    }
+
+    section {
+      padding: 4rem 1rem;
+      max-width: 960px;
+      margin: auto;
+    }
+
+    section:nth-child(even) {
+      background: #f1f5f9;
+    }
+
+    section h2 {
+      font-size: 2.4rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 3px solid #0f172a;
+      display: inline-block;
+      padding-bottom: 0.5rem;
+      color: #0f172a;
+    }
+
+    ul {
+      padding-left: 1.5rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    .skills-logos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .skills-logos img {
+      width: 50px;
+      height: 50px;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+
+    .projects-grid {
+      display: flex;
+      gap: 1.5rem;
+      overflow-x: auto;
+      padding-bottom: 1rem;
+      scroll-behavior: smooth;
+
+      /* Hide scrollbar for WebKit browsers (Chrome, Safari) */
+      scrollbar-width: none;
+      /* Firefox */
+      -ms-overflow-style: none;
+      /* IE and Edge */
+    }
+
+    .projects-grid::-webkit-scrollbar {
+      display: none;
+      /* Safari and Chrome */
+    }
+
+    .project-card {
+      flex: 0 0 400px;
+      /* fixed width so cards don’t shrink */
+      background: #fff;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      cursor: pointer;
+      transition: transform 0.3s ease, background 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      min-height: 320px;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      background: #e0f2fe;
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 200px;
+      /* fixed height */
+      object-fit: cover;
+      /* maintain aspect ratio, crop if needed */
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
+    .project-title {
+      font-size: 1.2rem;
+      margin-top: 0.7rem;
+      font-weight: 600;
+      color: #1e3a8a;
+      text-align: center;
+      /* center text under image */
+      flex-grow: 1;
+      /* take remaining space so all cards align */
+      display: flex;
+      align-items: center;
+      /* vertically center title text */
+      justify-content: center;
+      padding: 0 0.5rem;
+      /* some horizontal padding */
+    }
+
+    .button {
+      display: inline-block;
+      background: #1e3a8a;
+      color: white;
+      padding: 0.7rem 1.4rem;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-top: 1rem;
+      transition: background 0.3s ease;
+    }
+
+    .button:hover {
+      background: #f59e0b;
+    }
+
+    input,
+    textarea {
+      border: 1px solid #94a3b8;
+      border-radius: 5px;
+      font-size: 1rem;
+      background: #fff;
+      padding: 0.8rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: #1e293b;
+      color: white;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-logos {
+        flex-wrap: wrap;
+        justify-content: left;
+      }
+    }
+
+    @media (max-width: 1120px) {
+
+      body::before,
+      body::after {
+        display: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      nav a {
+        font-size: 0.9rem;
+      }
+    }
+
+    @media (min-width: 420px) {
+      nav {
+        justify-content: center;
+        overflow-x: visible;
+        white-space: normal;
+        font-size: 0.9rem;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .project-card {
+        flex: 0 0 90%;
+        /* takes 90% of screen */
+        margin: 0 auto;
+        /* center card */
+      }
+    }
+
+    .logo {
+      width: 75px;
+      height: 75px;
+      object-fit: contain;
+      margin-right: 1rem;
+      vertical-align: middle;
+    }
+
+    .exp-item {
+      display: flex;
+      align-items: center;  
+      gap: 5px;            
+      margin-top: 16px;
+    }
+
+
+    @media (max-width: 600px) {
+      .logo {
+        width: 50px;
+        height: 50px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="assets\resume photo.png" class="avatar" alt="Your Avatar">
+    <h1>Hi There, I'm Dinesh Kumar</h1>
+    <p>Software Developer</p>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/dinesh-kumar-kct/" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/dinesh-npc" target="_blank"><i class="fab fa-github"></i></a>
+      <br>
+      <a href="assets\23BIT023_Resume_final.pdf" class="button" download="23BIT023_Resume_final.pdf" target="_ blank"><i
+          class="fas fa-download" style="margin-right: 6px;"></i>Resume</a>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2><i class="fas fa-user"></i> About</h2>
+    <p>I’m an aspiring software developer pursuing B.Tech in Information Technology (2023–2027) at Kumaraguru College of Technology, with a strong interest in web development and machine learning. I enjoy building applications that combine clean design, logical thinking, and practical problem-solving.<br><br>I have hands-on experience developing full-stack applications using Flask, MongoDB, HTML, CSS, and JavaScript, along with creating machine learning–based solutions using Python, OpenCV, and MediaPipe. Working on these projects has helped me understand the importance of writing structured code, debugging efficiently, and improving solutions through continuous iteration.<br><br>I enjoy collaborating in team environments, learning from feedback, and applying my skills to real-world problems. Through projects, certifications, and internships, I actively work on strengthening my technical foundation and expanding my understanding of software development.<br><br>I am motivated to grow as a developer by contributing to impactful projects, gaining industry exposure, and continuously learning new technologies that help me build meaningful and reliable solutions.</p>
+  <section id="skills">
+    <h2><i class="fas fa-tools"></i> Skills</h2>
+    <ul>
+      <li><strong>Operating Systems:</strong> Windows, Linux (WSL)</li>  
+      <li><strong>Programming & Scripting:</strong> Python, C, JavaScript</li>
+      <li><strong>Web Technologies:</strong> HTML, CSS, Flask</li>
+      <li><strong>Databases:</strong> MySQL, MongoDB</li>
+      <li><strong>Machine Learning & Computer Vision:</strong>Machine Learning basics, OpenCV, MediaPipe</li>
+      <li><strong>Version Control:</strong> Git, Git Hub</li>
+      <li><strong>Tools:</strong> Google Colab, Excel, Figma</li>
+      <li><strong>Soft skills :</strong> Problem-solving, analytical thinking, teamwork, adaptability</li>
+    </ul>
+    <div class="skills-logos">
+      <img src="assets\python.png" alt="Python">
+      <img src="assets\sql.jpg" alt="SQL">
+      <img src="assets\excel.jpg" alt="Excel">
+      <img src="assets\html.jpg" alt="HTML">
+      <img src="assets\js.jpg" alt="JavaScript">
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2><i class="fas fa-briefcase"></i> Experience</h2>
+    <p><strong>AI/ML Virtual Intern - EduSkills (AICTE) (Jul 2025 - Sep 2025)</strong></p><br>
+    <div class="exp-item">
+      <img src="assets\aicte.png" alt="Company Logo" class="logo">
+      <ul>
+      <li>Completed a 10-week virtual internship focused on AI and Machine Learning</li>
+      <li>Worked on data analysis and basic machine learning model development</li>
+      <li>Gained hands-on experience with real-world AI use cases and problem statements</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2><i class="fas fa-chart-pie"></i> Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card" onclick="location.href='project1.html'">
+        <img src="assets\medihelp_logo.png" alt="medihelp Project">
+        <p class="project-title"> MediHelp – Health Risk Prediction System</p>
+      </div>
+      <div class="project-card" onclick="location.href='project2.html'">
+        <img src="assets/career logo.webp" alt="career Guidance Project">
+        <p class="project-title">Pathora – Career Guidance Platform</p>
+      </div>
+      <div class="project-card" onclick="location.href='project3.html'">
+        <img src="assets/hand_gesture.png" alt="Project">
+        <p class="project-title">Virtual Mouse Using Hand Gestures</p>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:2rem;">
+      <a href="https://github.com/dinesh-npc" class="button" target="_blank"><i class="fab fa-github"></i>
+        GitHub</a>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+    <div class="exp-item">
+      <img src="assets\kct_logo.jpg" alt="Company Logo" class="logo">
+      <p><strong>B.Tech in Information Technology</strong><br>Kumaraguru College of Technology (Anna
+        University)<br>2023 - 2027 | CGPA: 8.23</p>
+    </div>
+    <div class="exp-item">
+      <img src="assets\kvs-logo-with-bg.png" alt="KV Logo" class="logo">
+      <p>
+        <strong>Higher Secondary Education (Class XII)</strong><br>
+        Kendriya Vidyalaya AFS Sulur<br>
+        2022 – 2023 | 91.4%
+      </p>
+    </div>
+
+  </section>
+
+  <section id="contact">
+    <h2><i class="fas fa-envelope"></i> Contact</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required style="width:100%;margin-bottom:1rem;padding:0.8rem;">
+      <input type="email" placeholder="Your Email" required style="width:100%;margin-bottom:1rem;padding:0.8rem;">
+      <textarea placeholder="Your Message" required style="width:100%;padding:0.8rem;height:120px;"></textarea>
+      <button type="submit" class="button">Send</button>
+    </form>
+    <p style="margin-top:1rem;">Email: tdinesh9d@gmail.com</p>
+  </section>
+
+  <footer>
+    © 2025 Dinesh kumar. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = this.querySelector('input[type=text]').value;
+      const email = this.querySelector('input[type=email]').value;
+      const message = this.querySelector('textarea').value;
+      window.location.href = `mailto:tdinesh9d@gmail.com?subject=Contact from ${name}&body=Email: ${email}%0D%0A%0D%0A${message}`;
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

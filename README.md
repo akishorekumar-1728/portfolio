@@ -53,14 +53,6 @@ An intelligent cloud cost monitoring solution that analyzes cloud spending and p
 ### Terraform Drift Detector
 A DevOps tool that detects infrastructure drift between Terraform configuration and deployed cloud resources.
 
-## 📸 Screenshots
-
-<img width="1920" height="1200" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/884b0e2b-e6d1-4dc3-a962-8d60fcd54ca7" />
-
-
-## 📄 Resume
-
-You can download my latest resume directly from the portfolio.
 
 ## 📬 Contact
 

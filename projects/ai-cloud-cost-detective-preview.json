@@ -1,0 +1,20 @@
+{
+  "title": "AI Cloud Cost Detective",
+  "subtitle": "Interactive cloud cost analytics dashboard with AI recommendations.",
+  "highlights": [
+    "Analyze Azure cost trends",
+    "Identify unused / underutilized resources",
+    "AI-generated cost optimization recommendations",
+    "Charts + reports"
+  ],
+  "sections": {
+    "Overview": "AI Cloud Cost Detective is an AI-powered dashboard that analyzes Azure cloud spending, visualizes trends, and provides cost optimization recommendations.",
+    "Problem Statement": "Cloud costs can grow silently due to idle resources, inefficient configurations, and poor visibility into spending patterns.",
+    "Key Features": [
+      "Cost Dashboard",
+      "Azure Resource Analysis",
+      "AI Recommendations",
+      "Charts & Reports"
+    ]
+  }
+}

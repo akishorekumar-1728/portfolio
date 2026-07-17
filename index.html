@@ -210,7 +210,14 @@
             Resource Groups.
           </p>
 
-          <a href="projects/azure-dashboard.html"> View Case Study → </a>
+          <a
+            href="#"
+            class="project-link"
+            data-modal-target="case"
+            data-case-id="azure-dashboard"
+          >
+            View Case Study →
+          </a>
         </div>
 
         <div class="project">
@@ -222,7 +229,12 @@
             AI-powered dashboard for analyzing GitHub Actions pipeline failures.
           </p>
 
-          <a href="projects/ai-cicd-failure-analyzer.html">
+          <a
+            href="#"
+            class="project-link"
+            data-modal-target="ai-cicd-failure-analyzer"
+            data-case-id="ai-cicd-failure-analyzer"
+          >
             View Case Study →
           </a>
         </div>
@@ -236,9 +248,41 @@
             Interactive cloud cost analytics dashboard with AI recommendations.
           </p>
 
-          <a href="projects/ai-cloud-cost-detective.html">
+          <a
+            href="#"
+            class="project-link"
+            data-modal-target="ai-cloud-cost-detective"
+            data-case-id="ai-cloud-cost-detective"
+          >
             View Case Study →
           </a>
+        </div>
+      </div>
+
+      <!-- Case Study Modal (single reusable) -->
+      <div
+        class="case-modal"
+        id="caseModal"
+        aria-hidden="true"
+        role="dialog"
+        aria-modal="true"
+      >
+        <div class="case-modal__overlay" data-close-modal></div>
+
+        <div class="case-modal__content" role="document">
+          <div class="case-modal__top">
+            <div class="case-modal__title" id="caseModalTitle"></div>
+            <button
+              class="case-modal__close"
+              type="button"
+              aria-label="Close"
+              data-close-modal
+            >
+              ×
+            </button>
+          </div>
+
+          <div class="case-modal__body" id="caseModalBody"></div>
         </div>
       </div>
     </section>
@@ -290,5 +334,6 @@
     <footer>© 2026 A Kishore Kumar</footer>
 
     <script src="script.js"></script>
+    <script src="case_modal_inject.js"></script>
   </body>
 </html>

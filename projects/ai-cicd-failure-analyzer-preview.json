@@ -1,0 +1,20 @@
+{
+  "title": "AI CI/CD Failure Analyzer",
+  "subtitle": "AI-powered dashboard for analyzing GitHub Actions pipeline failures.",
+  "highlights": [
+    "Upload workflow logs for analysis",
+    "AI-based error categorization",
+    "Suggested fixes with clear explanations",
+    "Failure summaries + build history"
+  ],
+  "sections": {
+    "Overview": "AI CI/CD Failure Analyzer analyzes CI/CD pipeline failures and recommends solutions using GitHub Actions workflow logs.",
+    "Problem Statement": "CI/CD pipelines often fail due to configuration issues, dependency problems, permission errors, or environment inconsistencies.",
+    "Key Features": [
+      "Upload Logs",
+      "AI Failure Analysis",
+      "Suggested Fixes",
+      "Build History"
+    ]
+  }
+}

@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>Terraform Drift Detector | Kishore Kumar</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="../style.css" />
+
+    <style>
+      body {
+        background: #08111f;
+        color: white;
+      }
+
+      .project-header {
+        padding: 120px 10% 60px;
+        text-align: center;
+      }
+
+      .project-header img {
+        width: 100%;
+        max-width: 900px;
+        border-radius: 20px;
+        box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+      }
+
+      .project-title {
+        font-size: 50px;
+        margin-top: 40px;
+      }
+
+      .badges {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin: 30px 0;
+      }
+
+      .badge {
+        background: #1e293b;
+        padding: 10px 18px;
+        border-radius: 40px;
+      }
+
+      .project-container {
+        width: 90%;
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      .section {
+        margin: 70px 0;
+      }
+
+      .section h2 {
+        margin-bottom: 20px;
+        color: #38bdf8;
+      }
+
+      .section p {
+        line-height: 1.8;
+        color: #cbd5e1;
+      }
+
+      .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+      }
+
+      .feature {
+        background: #111827;
+        padding: 25px;
+        border-radius: 15px;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 20px;
+      }
+
+      .gallery img {
+        width: 100%;
+        border-radius: 15px;
+      }
+
+      .buttons {
+        margin-top: 40px;
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        padding: 14px 28px;
+        background: #3b82f6;
+        border-radius: 40px;
+        color: white;
+        text-decoration: none;
+      }
+
+      .btn:hover {
+        background: #2563eb;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="project-header">
+      <img src="../assets/terraform-drift-detector-hero.png" />
+
+      <h1 class="project-title">Terraform Drift Detector</h1>
+
+      <div class="badges">
+        <div class="badge">Terraform</div>
+        <div class="badge">Python</div>
+        <div class="badge">Azure</div>
+        <div class="badge">Docker</div>
+      </div>
+
+      <div class="buttons">
+        <a href="https://github.com/akishorekumar-1728" class="btn">
+          <i class="fab fa-github"></i>
+          GitHub
+        </a>
+
+        <a href="../index.html" class="btn"> ← Portfolio </a>
+      </div>
+    </header>
+
+    <div class="project-container">
+      <section class="section">
+        <h2>Overview</h2>
+        <p>
+          Terraform Drift Detector compares Terraform state with live Azure
+          infrastructure to detect configuration drift—helping teams maintain
+          reliable Infrastructure-as-Code practices.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Problem Statement</h2>
+        <p>
+          Over time, manual changes or automated processes can modify live Azure
+          resources. These deviations from the desired Terraform configuration
+          create drift, leading to security risks, unexpected behavior, and
+          deployment inconsistencies.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Solution</h2>
+        <p>
+          The tool retrieves the Terraform-managed state and inspects live
+          resources in Azure. It then highlights differences, summarizes
+          affected resources, and produces reports with clear drift findings.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+          <div class="feature">
+            <h3>Drift Detection</h3>
+            <p>
+              Identify differences between desired Terraform state and live
+              Azure.
+            </p>
+          </div>
+
+          <div class="feature">
+            <h3>Infrastructure Comparison</h3>
+            <p>Compare configurations at resource and property levels.</p>
+          </div>
+
+          <div class="feature">
+            <h3>Resource Reports</h3>
+            <p>
+              Generate structured reports that explain what changed and where.
+            </p>
+          </div>
+
+          <div class="feature">
+            <h3>Dashboard</h3>
+            <p>Provide a summary view of drift status and priority levels.</p>
+          </div>
+
+          <div class="feature">
+            <h3>AI Suggestions</h3>
+            <p>Recommend steps to reconcile drift safely and efficiently.</p>
+          </div>
+
+          <div class="feature">
+            <h3>Export Report</h3>
+            <p>Export findings for sharing with teams and documentation.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Technical Implementation</h2>
+        <p>
+          Implemented using Python to orchestrate Terraform state parsing and
+          Azure resource inspection. Azure APIs support live infrastructure
+          retrieval. Docker is used for packaging so that the tool can run
+          consistently in different environments.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Architecture</h2>
+        <img src="../assets/terraform-drift-detector-architecture.png" />
+      </section>
+
+      <section class="section">
+        <h2>Screenshots Gallery</h2>
+        <div class="gallery">
+          <img src="../assets/terraform-drift-detector-1.png" />
+          <img src="../assets/terraform-drift-detector-2.png" />
+          <img src="../assets/terraform-drift-detector-3.png" />
+          <img src="../assets/terraform-drift-detector-4.png" />
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Challenges</h2>
+        <ul>
+          <li>
+            Mapping Terraform state resources to live Azure resource
+            identifiers.
+          </li>
+          <li>
+            Handling partial drift due to dynamic or auto-managed properties.
+          </li>
+          <li>
+            Presenting differences in a way that is actionable for engineers.
+          </li>
+          <li>Designing safe reconciliation recommendations.</li>
+          <li>
+            Ensuring the comparison process remains performant for large
+            environments.
+          </li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Learning Outcomes</h2>
+        <ul>
+          <li>Terraform state interpretation and comparison strategies</li>
+          <li>Azure API-driven infrastructure inspection</li>
+          <li>Python orchestration for infrastructure tooling</li>
+          <li>Packaging and deployment using Docker</li>
+          <li>Creating readable reports for drift management</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Future Improvements</h2>
+        <ul>
+          <li>Scheduled drift scans with configurable thresholds</li>
+          <li>Deeper property-level drift analysis and severity scoring</li>
+          <li>Automated pull request generation for reconciliation</li>
+          <li>Support for additional cloud resources and providers</li>
+          <li>
+            Enhanced AI suggestions using incident history and best practices
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>© 2026 A Kishore Kumar</footer>
+  </body>
+</html>

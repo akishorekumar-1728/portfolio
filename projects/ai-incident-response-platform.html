@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>AI Incident Response Platform | Kishore Kumar</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="../style.css" />
+
+    <style>
+      body {
+        background: #08111f;
+        color: white;
+      }
+
+      .project-header {
+        padding: 120px 10% 60px;
+        text-align: center;
+      }
+
+      .project-header img {
+        width: 100%;
+        max-width: 900px;
+        border-radius: 20px;
+        box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+      }
+
+      .project-title {
+        font-size: 50px;
+        margin-top: 40px;
+      }
+
+      .badges {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin: 30px 0;
+      }
+
+      .badge {
+        background: #1e293b;
+        padding: 10px 18px;
+        border-radius: 40px;
+      }
+
+      .project-container {
+        width: 90%;
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      .section {
+        margin: 70px 0;
+      }
+
+      .section h2 {
+        margin-bottom: 20px;
+        color: #38bdf8;
+      }
+
+      .section p {
+        line-height: 1.8;
+        color: #cbd5e1;
+      }
+
+      .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+      }
+
+      .feature {
+        background: #111827;
+        padding: 25px;
+        border-radius: 15px;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 20px;
+      }
+
+      .gallery img {
+        width: 100%;
+        border-radius: 15px;
+      }
+
+      .buttons {
+        margin-top: 40px;
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        padding: 14px 28px;
+        background: #3b82f6;
+        border-radius: 40px;
+        color: white;
+        text-decoration: none;
+      }
+
+      .btn:hover {
+        background: #2563eb;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="project-header">
+      <img src="../assets/ai-incident-response-platform-hero.png" />
+
+      <h1 class="project-title">AI Incident Response Platform</h1>
+
+      <div class="badges">
+        <div class="badge">FastAPI</div>
+        <div class="badge">Docker</div>
+        <div class="badge">Kubernetes</div>
+        <div class="badge">Prometheus</div>
+        <div class="badge">Grafana</div>
+        <div class="badge">Python</div>
+      </div>
+
+      <div class="buttons">
+        <a href="https://github.com/akishorekumar-1728" class="btn">
+          <i class="fab fa-github"></i>
+          GitHub
+        </a>
+
+        <a href="../index.html" class="btn"> ← Portfolio </a>
+      </div>
+    </header>
+
+    <div class="project-container">
+      <section class="section">
+        <h2>Overview</h2>
+        <p>
+          AI Incident Response Platform is a cloud-native incident response
+          system that collects alerts, analyzes incidents, and provides
+          AI-assisted remediation recommendations for faster and more reliable
+          recovery.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Problem Statement</h2>
+        <p>
+          When incidents happen, teams often face alert overload and scattered
+          operational data. Manual triage is slow, and delays can increase
+          downtime. There is a need for a structured platform that helps
+          interpret alerts and recommend remediation actions.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Solution</h2>
+        <p>
+          The platform integrates Kubernetes monitoring signals and metrics from
+          Prometheus/Grafana, then applies AI logic to identify probable
+          incident causes and propose remediation steps that support incident
+          responders.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+          <div class="feature">
+            <h3>Incident Dashboard</h3>
+            <p>
+              Track active incidents with status, summaries, and drill-down
+              views.
+            </p>
+          </div>
+
+          <div class="feature">
+            <h3>Alert Monitoring</h3>
+            <p>
+              Continuously collect and organize monitoring alerts for faster
+              triage.
+            </p>
+          </div>
+
+          <div class="feature">
+            <h3>Kubernetes Integration</h3>
+            <p>
+              Correlate alerts with Kubernetes workloads and cluster components.
+            </p>
+          </div>
+
+          <div class="feature">
+            <h3>AI Recommendations</h3>
+            <p>Suggest remediation actions using incident analysis outputs.</p>
+          </div>
+
+          <div class="feature">
+            <h3>Prometheus Metrics</h3>
+            <p>
+              Use metrics for deeper context on system behavior during
+              incidents.
+            </p>
+          </div>
+
+          <div class="feature">
+            <h3>Grafana Visualization</h3>
+            <p>Show operational trends and charts to support investigation.</p>
+          </div>
+
+          <div class="feature">
+            <h3>Incident Timeline</h3>
+            <p>
+              Provide chronological sequence of events for root-cause analysis.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Technical Implementation</h2>
+        <p>
+          The backend is built with FastAPI and packaged using Docker for
+          consistent runtime. Kubernetes deploys and orchestrates the platform.
+          Operational telemetry is collected via Prometheus metrics, while
+          Grafana provides dashboards and visualization. AI-driven insights are
+          generated from incident context and monitoring signals.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Architecture</h2>
+        <img src="../assets/ai-incident-response-platform-architecture.png" />
+      </section>
+
+      <section class="section">
+        <h2>Screenshots Gallery</h2>
+        <div class="gallery">
+          <img src="../assets/ai-incident-response-platform-1.png" />
+          <img src="../assets/ai-incident-response-platform-2.png" />
+          <img src="../assets/ai-incident-response-platform-3.png" />
+          <img src="../assets/ai-incident-response-platform-4.png" />
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Challenges</h2>
+        <ul>
+          <li>Correlating heterogeneous alerts with specific workloads.</li>
+          <li>
+            Designing incident timelines that reflect real operational
+            sequences.
+          </li>
+          <li>
+            Balancing AI recommendations with safety and reliability
+            constraints.
+          </li>
+          <li>
+            Ensuring metric ingestion remains consistent during high event
+            rates.
+          </li>
+          <li>
+            Creating dashboards that help responders quickly find actionable
+            context.
+          </li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Learning Outcomes</h2>
+        <ul>
+          <li>FastAPI service design and API integrations</li>
+          <li>Kubernetes-native deployment patterns</li>
+          <li>Prometheus metrics usage for monitoring context</li>
+          <li>Grafana-driven operational visualization</li>
+          <li>Building AI assistance for incident remediation workflows</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Future Improvements</h2>
+        <ul>
+          <li>Automated remediation workflows with approval gates</li>
+          <li>Enhanced AI reasoning with confidence scoring</li>
+          <li>Multi-cluster incident correlation support</li>
+          <li>Role-based views for on-call and engineering teams</li>
+          <li>
+            Post-incident analytics and continuous improvement feedback loops
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>© 2026 A Kishore Kumar</footer>
+  </body>
+</html>

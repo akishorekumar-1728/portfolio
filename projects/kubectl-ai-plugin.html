@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>kubectl AI Plugin | Kishore Kumar</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="../style.css" />
+
+    <style>
+      body {
+        background: #08111f;
+        color: white;
+      }
+
+      .project-header {
+        padding: 120px 10% 60px;
+        text-align: center;
+      }
+
+      .project-header img {
+        width: 100%;
+        max-width: 900px;
+        border-radius: 20px;
+        box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+      }
+
+      .project-title {
+        font-size: 50px;
+        margin-top: 40px;
+      }
+
+      .badges {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin: 30px 0;
+      }
+
+      .badge {
+        background: #1e293b;
+        padding: 10px 18px;
+        border-radius: 40px;
+      }
+
+      .project-container {
+        width: 90%;
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      .section {
+        margin: 70px 0;
+      }
+
+      .section h2 {
+        margin-bottom: 20px;
+        color: #38bdf8;
+      }
+
+      .section p {
+        line-height: 1.8;
+        color: #cbd5e1;
+      }
+
+      .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+      }
+
+      .feature {
+        background: #111827;
+        padding: 25px;
+        border-radius: 15px;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 20px;
+      }
+
+      .gallery img {
+        width: 100%;
+        border-radius: 15px;
+      }
+
+      .buttons {
+        margin-top: 40px;
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        padding: 14px 28px;
+        background: #3b82f6;
+        border-radius: 40px;
+        color: white;
+        text-decoration: none;
+      }
+
+      .btn:hover {
+        background: #2563eb;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="project-header">
+      <img src="../assets/kubectl-ai-plugin-hero.png" />
+
+      <h1 class="project-title">kubectl AI Plugin</h1>
+
+      <div class="badges">
+        <div class="badge">Python</div>
+        <div class="badge">Typer</div>
+        <div class="badge">Rich</div>
+        <div class="badge">Kubernetes</div>
+        <div class="badge">Ollama</div>
+      </div>
+
+      <div class="buttons">
+        <a href="https://github.com/akishorekumar-1728" class="btn">
+          <i class="fab fa-github"></i>
+          GitHub
+        </a>
+
+        <a href="../index.html" class="btn"> ← Portfolio </a>
+      </div>
+    </header>
+
+    <div class="project-container">
+      <section class="section">
+        <h2>Overview</h2>
+        <p>
+          kubectl AI Plugin is a CLI plugin that helps Kubernetes administrators
+          diagnose cluster issues using natural language AI assistance. It
+          delivers terminal-friendly explanations and diagnostics directly
+          within a kubectl-like workflow.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Problem Statement</h2>
+        <p>
+          Kubernetes troubleshooting can be difficult for operators, especially
+          when pods fail, resources remain unhealthy, or logs are noisy.
+          Understanding what to check and how to interpret findings often
+          consumes significant time.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Solution</h2>
+        <p>
+          The plugin connects to Kubernetes to collect health and diagnostic
+          information, then uses AI to translate operational signals into clear,
+          actionable guidance that fits naturally in the terminal.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+          <div class="feature">
+            <h3>kubectl Integration</h3>
+            <p>Provide a seamless CLI experience aligned with kubectl usage.</p>
+          </div>
+
+          <div class="feature">
+            <h3>AI Diagnostics</h3>
+            <p>Use AI to interpret symptoms and suggest likely root causes.</p>
+          </div>
+
+          <div class="feature">
+            <h3>Cluster Health</h3>
+            <p>Summarize health status for nodes, pods, and key workloads.</p>
+          </div>
+
+          <div class="feature">
+            <h3>Resource Explanation</h3>
+            <p>
+              Explain relevant cluster resources and how they relate to the
+              issue.
+            </p>
+          </div>
+
+          <div class="feature">
+            <h3>Namespace Analysis</h3>
+            <p>Analyze specific namespaces and list impacted components.</p>
+          </div>
+
+          <div class="feature">
+            <h3>Terminal UI</h3>
+            <p>
+              Use Rich-style output to present diagnostics clearly in the
+              terminal.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Technical Implementation</h2>
+        <p>
+          Built in Python using Typer to implement a structured CLI. Kubernetes
+          APIs are used to gather cluster state and diagnostics. Rich powers the
+          terminal UI. Ollama provides the local AI assistant capabilities that
+          generate natural language explanations and recommendations.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Architecture</h2>
+        <img src="../assets/kubectl-ai-plugin-architecture.png" />
+      </section>
+
+      <section class="section">
+        <h2>Screenshots Gallery</h2>
+        <div class="gallery">
+          <img src="../assets/kubectl-ai-plugin-1.png" />
+          <img src="../assets/kubectl-ai-plugin-2.png" />
+          <img src="../assets/kubectl-ai-plugin-3.png" />
+          <img src="../assets/kubectl-ai-plugin-4.png" />
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Challenges</h2>
+        <ul>
+          <li>
+            Interpreting complex Kubernetes signals into concise explanations.
+          </li>
+          <li>
+            Handling large volumes of logs and resource statuses efficiently.
+          </li>
+          <li>
+            Designing terminal output that remains readable and actionable.
+          </li>
+          <li>
+            Ensuring safe and helpful AI recommendations for operational use.
+          </li>
+          <li>
+            Supporting varied cluster configurations and permission constraints.
+          </li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Learning Outcomes</h2>
+        <ul>
+          <li>Python CLI development with Typer</li>
+          <li>Rich terminal UI techniques</li>
+          <li>Kubernetes diagnostics collection and analysis</li>
+          <li>Integrating local AI through Ollama</li>
+          <li>Building developer tools that reduce troubleshooting time</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Future Improvements</h2>
+        <ul>
+          <li>More advanced diagnostic flows for common failure scenarios</li>
+          <li>
+            Better context gathering from events and recent deployment history
+          </li>
+          <li>Multi-cluster support and configuration presets</li>
+          <li>
+            AI suggestion confidence scoring and safer recommendation modes
+          </li>
+          <li>Exportable troubleshooting reports for teams</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>© 2026 A Kishore Kumar</footer>
+  </body>
+</html>
